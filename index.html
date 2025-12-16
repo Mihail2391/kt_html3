@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Простой адаптивный сайт</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="#">MySite</a>
+
+      <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="nav">
+        <a href="#about">О проекте</a>
+        <a href="#services">Блоки</a>
+        <a href="#gallery">Галерея</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <h1>Адаптивный сайт на Grid + медиазапросах</h1>
+          <p>
+            Макет меняется на телефоне и планшете: сетка, типографика,
+            карточки и меню подстраиваются под ширину экрана.
+          </p>
+          <div class="hero__actions">
+            <a class="btn" href="#services">Смотреть блоки</a>
+            <a class="btn btn--ghost" href="#contacts">Связаться</a>
+          </div>
+        </div>
+
+        <div class="hero__card">
+          <div class="badge">CSS Grid</div>
+          <h2>Чистая верстка</h2>
+          <p>Без фреймворков. Только HTML + CSS + немного JS.</p>
+          <ul class="list">
+            <li>Grid layout</li>
+            <li>Flex для мелких блоков</li>
+            <li>Медиазапросы</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section__title">О проекте</h2>
+        <p class="section__desc">
+          Это учебный шаблон. Секция и карточки перестраиваются по ширине экрана.
+        </p>
+
+        <div class="features">
+          <article class="feature">
+            <h3>Сетка</h3>
+            <p>Используется Grid: колонки меняются 3 → 2 → 1.</p>
+          </article>
+          <article class="feature">
+            <h3>Адаптивность</h3>
+            <p>Медиазапросы под 1024px и 640px.</p>
+          </article>
+          <article class="feature">
+            <h3>Навигация</h3>
+            <p>На телефоне — бургер-меню.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="services">
+      <div class="container">
+        <h2 class="section__title">Блоки (карточки)</h2>
+        <p class="section__desc">Ниже — сетка карточек на Grid.</p>
+
+        <div class="cards">
+          <article class="card">
+            <h3>Карточка 1</h3>
+            <p>Описание блока. На мобильном будет одна колонка.</p>
+          </article>
+          <article class="card">
+            <h3>Карточка 2</h3>
+            <p>Описание блока. На планшете — две колонки.</p>
+          </article>
+          <article class="card">
+            <h3>Карточка 3</h3>
+            <p>Описание блока. На ПК — три колонки.</p>
+          </article>
+          <article class="card">
+            <h3>Карточка 4</h3>
+            <p>Небольшой контент, чтобы показать одинаковую высоту карточек.</p>
+          </article>
+          <article class="card">
+            <h3>Карточка 5</h3>
+            <p>Можно заменить текст под свою тему (портфолио / визитка / курс).</p>
+          </article>
+          <article class="card">
+            <h3>Карточка 6</h3>
+            <p>Главное — показать Grid + медиазапросы в CSS.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="container">
+        <h2 class="section__title">Галерея (адаптивные картинки)</h2>
+        <p class="section__desc">Изображения тянутся по ширине и не ломают сетку.</p>
+
+        <div class="gallery">
+          <figure class="photo">
+            <img src="https://picsum.photos/600/400?random=11" alt="Фото 1">
+          </figure>
+          <figure class="photo">
+            <img src="https://picsum.photos/600/400?random=12" alt="Фото 2">
+          </figure>
+          <figure class="photo">
+            <img src="https://picsum.photos/600/400?random=13" alt="Фото 3">
+          </figure>
+          <figure class="photo">
+            <img src="https://picsum.photos/600/400?random=14" alt="Фото 4">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="contacts">
+      <div class="container">
+        <h2 class="section__title">Контакты</h2>
+        <p class="section__desc">Форма адаптируется: 2 колонки → 1 колонка.</p>
+
+        <form class="form">
+          <label class="field">
+            <span>Имя</span>
+            <input type="text" placeholder="Введите имя" required>
+          </label>
+
+          <label class="field">
+            <span>Email</span>
+            <input type="email" placeholder="mail@example.com" required>
+          </label>
+
+          <label class="field field--full">
+            <span>Сообщение</span>
+            <textarea rows="4" placeholder="Текст сообщения"></textarea>
+          </label>
+
+          <button class="btn field--full" type="submit">Отправить</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© 2025 MySite</span>
+      <span class="muted">Адаптивная верстка (Grid + media queries)</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
